@@ -19,7 +19,7 @@ An open-source Windows toolkit for investigating slow, unstable, or unreachable 
 | What is Windows seeing right now? | Adapter details, Wi-Fi, DHCP, and live TCP connections |
 | Do I have enough evidence to share or compare? | Charts, saved baselines, and redacted reports |
 
-**Built with Python**,, React, SQLite, and Windows networking APIs. [Explore the code](https://github.com/Ignosity/Signal-Diagnostics) · [Download the Windows release](https://github.com/Ignosity/Signal-Diagnostics/releases/tag/v1.0.0)
+**Built with Python**, React, SQLite, and Windows networking APIs. [Explore the code](https://github.com/Ignosity/Signal-Diagnostics) · [Download the Windows release](https://github.com/Ignosity/Signal-Diagnostics/releases/tag/v1.0.0)
 
 ## How I troubleshoot
 
